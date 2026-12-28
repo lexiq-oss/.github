@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lexiq-oss/.github/main/profile/assets/lockup-on-dark.svg">
+  <img src="https://raw.githubusercontent.com/lexiq-oss/.github/main/profile/assets/lockup.svg" width="360" alt="lexiq-oss">
+</picture>
+
 # Welcome to Lexiq OSS 👋
 
 Lexiq OSS is an open-source organization dedicated to building innovative software solutions and contributing to the developer community.
