@@ -3,23 +3,21 @@
   <img src="https://raw.githubusercontent.com/lexiq-oss/.github/main/profile/assets/lockup.svg" width="360" alt="lexiq-oss">
 </picture>
 
-# Welcome to Lexiq OSS 👋
+# Lexiq
 
-Lexiq OSS is an open-source organization dedicated to building innovative software solutions and contributing to the developer community.
+Tools for people who write. We started with research papers.
 
-## About Us
+Website: [lexiq.app](https://lexiq.app).
 
-We believe in the power of open-source collaboration and are committed to creating high-quality tools and libraries that help developers build better software.
+## Products
 
-## Get Involved
+- **[Lexiq Writer](https://writer.lexiq.app)** is a free LaTeX editor for Mac, Windows and Linux, now in beta. [Repository](https://github.com/lexiq-oss/writer)
+- **[fastacro](https://fastacro.lexiq.app)** is a LaTeX package for acronyms that stays fast in long documents. [Repository](https://github.com/lexiq-oss/fastacro)
 
-We welcome contributions from developers of all skill levels! Feel free to:
+## Help
 
-- ⭐ Star our repositories
-- 🐛 Report issues
-- 🔧 Submit pull requests
-- 💬 Join discussions
+Open an issue in the product's repository. Report a security problem in Lexiq Writer [privately](https://github.com/lexiq-oss/writer/security/advisories/new).
 
----
+## Brand
 
-*Building the future of software, together.*
+Logos and colors are at [lexiq.app/brand](https://lexiq.app/brand/).
